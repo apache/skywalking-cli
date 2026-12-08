@@ -105,7 +105,7 @@ jobs:
         run: make install DESTDIR=/usr/local/bin
 
       - name: Test commands
-        uses: apache/skywalking-infra-e2e@56ac8befeb5f910f2dc9339e65d07cd18953f90e
+        uses: apache/skywalking-infra-e2e@8bb8499880c9660311c501854c47452ce2ca6c00
         with:
           e2e-file: test/cases/basic/test.yaml
 
@@ -125,7 +125,7 @@ jobs:
         run: make install DESTDIR=/usr/local/bin
 
       - name: Test admin commands
-        uses: apache/skywalking-infra-e2e@56ac8befeb5f910f2dc9339e65d07cd18953f90e
+        uses: apache/skywalking-infra-e2e@8bb8499880c9660311c501854c47452ce2ca6c00
         with:
           e2e-file: test/cases/admin/test.yaml
 
@@ -145,7 +145,7 @@ jobs:
         run: make install DESTDIR=/usr/local/bin
 
       - name: Test OAL live debugging
-        uses: apache/skywalking-infra-e2e@56ac8befeb5f910f2dc9339e65d07cd18953f90e
+        uses: apache/skywalking-infra-e2e@8bb8499880c9660311c501854c47452ce2ca6c00
         with:
           e2e-file: test/cases/live-debugging/test.yaml
 

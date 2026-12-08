@@ -14,6 +14,7 @@ Release Notes.
   the binary for the machine's architecture instead of always `amd64`, and `install.bat` no longer rewrites the system
   `PATH` with `setx`, which cut it at 1024 characters and added the install directory again on every run. A new
   workflow runs both scripts on Linux, macOS and Windows every week.
+* Upgrade `golang.org/x/crypto` to v0.59.0 (with `golang.org/x/sys` v0.50.0, `golang.org/x/term` v0.48.0, `golang.org/x/text` v0.44.0 and `golang.org/x/sync` v0.25.0) to fix GO-2026-5932.
 
 0.16.0
 ------------------
